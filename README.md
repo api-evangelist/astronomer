@@ -72,23 +72,10 @@ Astronomer is the company behind Astro, a fully managed data operations platform
 
 Everything profiled for Astronomer is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/astronomer/](https://apis.io/providers/astronomer/)** — or go straight to one of the APIs or properties below.
 
-### APIs (15)
+### APIs (2)
 
-- [Astronomer AllowedIpAddressRange API](https://apis.io/apis/astronomer/astronomer-allowedipaddressrange-api/) — The AllowedIpAddressRange API from Astronomer — 4 operation(s) for allowedipaddressrange.
-- [Astronomer Authorization API](https://apis.io/apis/astronomer/astronomer-authorization-api/) — The Authorization API from Astronomer — 1 operation(s) for authorization.
-- [Astronomer Cluster API](https://apis.io/apis/astronomer/astronomer-cluster-api/) — A `cluster` object represents an Astro cluster, which is a Kubernetes cluster that hosts the infrastructure required to run Deployments. Make requests to…
-- [Astronomer Deploy API](https://apis.io/apis/astronomer/astronomer-deploy-api/) — The Deploy API from Astronomer — 4 operation(s) for deploy.
-- [Astronomer Deployment API](https://apis.io/apis/astronomer/astronomer-deployment-api/) — The `deployment` object represents an Astro Deployment, which is a hosted Airflow environment that is powered by all core Airflow components, including…
-- [Astronomer Environment API](https://apis.io/apis/astronomer/astronomer-environment-api/) — The Environment API from Astronomer — 3 operation(s) for environment.
-- [Astronomer Invite API](https://apis.io/apis/astronomer/astronomer-invite-api/) — The Invite API from Astronomer — 2 operation(s) for invite.
-- [Astronomer Options API](https://apis.io/apis/astronomer/astronomer-options-api/) — The Options API from Astronomer — 2 operation(s) for options.
-- [Astronomer Organization API](https://apis.io/apis/astronomer/astronomer-organization-api/) — The `organization` object contains the metadata and configurations of an Astro Organization. It does not include objects within the Organization, such as…
-- [Astronomer Role API](https://apis.io/apis/astronomer/astronomer-role-api/) — The Role API from Astronomer — 4 operation(s) for role.
-- [Astronomer Team API](https://apis.io/apis/astronomer/astronomer-team-api/) — The `team` object represents an Astro Team, which is a group of users that share the same permissions across your Organization and Workspaces. Make requests…
-- [Astronomer User API](https://apis.io/apis/astronomer/astronomer-user-api/) — The `user` object represents a user account in your Astro Organization. Astro creates a new `user` object whenever you invite a user by email or add a user…
-- [Astronomer Workspace API](https://apis.io/apis/astronomer/astronomer-workspace-api/) — The `workspace` object represents an Astro Workspace, which is a collection of Deployments that can be accessed by a specific group of users. It contains…
-- [Astronomer Agent Token API](https://apis.io/apis/astronomer/astronomer-agent-token-api/) — The Agent Token API from Astronomer — 2 operation(s) for agent token.
-- [Astronomer API Token API](https://apis.io/apis/astronomer/astronomer-api-token-api/) — The `apitoken` object represents a single API token within your Organization. API tokens are used to authenticate automated tools and processes to your…
+- [Astronomer Mux Create Upload API](https://apis.io/apis/astronomer/astronomer-mux-create-upload-api/) — The Mux Create Upload API from Astronomer — 1 operation(s) for mux create upload.
+- [Astronomer Mux Get Playback Id API](https://apis.io/apis/astronomer/astronomer-mux-get-playback-id-api/) — The Mux Get Playback Id API from Astronomer — 1 operation(s) for mux get playback id.
 
 ### Published properties
 
@@ -105,6 +92,12 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Astronomer Agentic Access](https://apis.io/agentic-access/astronomer/astronomer-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Astronomer Context](https://apis.io/jsonld/astronomer/astronomer-context/)
 
 #### Collections (15)
 
@@ -126,11 +119,19 @@ Postman and Open Collection request collections.
 - [Astro Platform AgentToken User API](https://apis.io/collections/astronomer/open-astronomer-user-api/)
 - [Astro Platform AgentToken Workspace API](https://apis.io/collections/astronomer/open-astronomer-workspace-api/)
 
-#### Overlays (1)
+#### Overlays (3)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Astronomer Astro Overlay](https://apis.io/overlays/astronomer/astronomer-astro-overlay/)
+- [Astronomer Mux Create Upload Api Phrasing Overlay](https://apis.io/overlays/astronomer/astronomer-mux-create-upload-api-phrasing-overlay/)
+- [Astronomer Mux Get Playback Id Api Phrasing Overlay](https://apis.io/overlays/astronomer/astronomer-mux-get-playback-id-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Astronomer API Rules](https://apis.io/rules/astronomer/astronomer-rules/)
 
 #### Security (4)
 
@@ -141,6 +142,18 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Astronomer Trust Center](https://apis.io/security/astronomer/astronomer-trust-center/)
 - [Astronomer Vulnerability Disclosure](https://apis.io/security/astronomer/astronomer-vulnerability-disclosure/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Astronomer Plans Pricing](https://apis.io/plans/astronomer/astronomer-plans-pricing/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Astronomer Finops](https://apis.io/finops/astronomer/astronomer-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -148,8 +161,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://astronomer.io)
 - [Documentation](https://www.astronomer.io/docs)
 - [Getting started](https://www.astronomer.io/docs/astro/api/v-1/get-started)
+- [API reference](https://www.astronomer.io/docs/)
 - [Pricing](https://www.astronomer.io/pricing)
 - [Sign up](https://www.astronomer.io/try-astro/)
+- [Support](https://support.astronomer.io/hc/en-us)
 - [Blog](https://www.astronomer.io/blog/)
 - [Security](https://www.astronomer.io/vulnerability-disclosure/)
 - [Compliance](https://trust.astronomer.io)
