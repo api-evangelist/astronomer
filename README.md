@@ -119,11 +119,12 @@ Postman and Open Collection request collections.
 - [Astro Platform AgentToken User API](https://apis.io/collections/astronomer/open-astronomer-user-api/)
 - [Astro Platform AgentToken Workspace API](https://apis.io/collections/astronomer/open-astronomer-workspace-api/)
 
-#### Overlays (3)
+#### Overlays (4)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Astronomer Astro Overlay](https://apis.io/overlays/astronomer/astronomer-astro-overlay/)
+- [Astronomer Mux Create Upload Api Overlay](https://apis.io/overlays/astronomer/astronomer-mux-create-upload-api-overlay/)
 - [Astronomer Mux Create Upload Api Phrasing Overlay](https://apis.io/overlays/astronomer/astronomer-mux-create-upload-api-phrasing-overlay/)
 - [Astronomer Mux Get Playback Id Api Phrasing Overlay](https://apis.io/overlays/astronomer/astronomer-mux-get-playback-id-api-phrasing-overlay/)
 
@@ -175,24 +176,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 52.0** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 61.5** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 41.0 |
-| Contract governance | 4.5 |
-| Operational transparency | 52.6 |
-| Developer ergonomics | 63.2 |
-| Access clarity | 60.5 |
+| Contract quality | 47.2 |
+| Contract governance | 18.2 |
+| Operational transparency | 54.8 |
+| Developer ergonomics | 60.1 |
+| Access clarity | 93.6 |
 
-**Agent readiness 30.7** — agent-ready
+**Agent readiness 29.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | documented (partial credit) |
+| Reversibility Documented | — |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
@@ -202,7 +203,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -211,6 +212,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
